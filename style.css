@@ -71,6 +71,15 @@ footer{min-height:145px}
 .legal section{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:2.25rem}
 .legal p{margin-top:1.15rem;font-size:1.125rem;line-height:1.7}
 .legal .date{font-size:1rem}
+.guide-links a{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem 0;border-top:1px solid var(--line);font-size:clamp(1.05rem,1.6vw,1.35rem);text-decoration:none}
+.guide-links a:last-child{border-bottom:1px solid var(--line)}
+.guide-links span{font-size:1.45rem;line-height:1}
+.guide-links a:hover,.guide-links a:focus-visible{color:white}
+.guide h1{font-size:clamp(2.8rem,6.4vw,5rem);line-height:1.04;text-wrap:balance}
+.guide h1+p{font-size:clamp(1.15rem,2vw,1.35rem);color:#eceff3}
+.guide .actions{margin:1.5rem 0}
+.guide .download{display:inline-flex;color:#061118}
+@media(max-width:400px){header.wrap{flex-wrap:wrap;gap:.8rem;padding:1rem 0}header nav{flex-wrap:wrap}.guide .download{font-size:1rem;padding:.85rem}.guide .download svg{flex-shrink:0}}
 @media(max-width:1050px){.wrap{width:89%}.copy p{max-width:23rem}.hero h1{font-size:9.5vw}.hero{min-height:545px}.actions{gap:.8rem}.download{padding:.9rem 1rem}.numbers{gap:8%}.stats{padding-left:8%}.report{gap:4%}.games{margin:0 calc(2.318% - 15px)}button{width:30px}}
 @media(max-width:850px){.report{grid-template-columns:1fr;gap:2.5rem;padding:0 0 2rem}.stats{padding:1.8rem 0 0;border-left:0;border-top:1px solid var(--line)}.numbers{margin:1.1rem 0;gap:14%}.intro{margin-bottom:2rem}.faq{grid-template-columns:1fr;gap:2rem}.hero{padding:3rem 0}.actions{flex-direction:column;align-items:flex-start}.brand{font-size:1.65rem}.copy p{font-size:1.05rem;margin:1.55rem 0}}
 @media(max-width:690px){.wrap{width:88%}header{min-height:78px}header nav a:nth-child(2),header nav a:nth-child(3){display:none}nav{font-size:.91rem;gap:1rem}.support{padding:.35rem .7rem}.hero{flex-direction:column;padding:2.5rem 0 0;text-align:center}.copy{width:100%}.hero h1{font-size:clamp(4rem,15vw,6rem)}.copy p{margin:1.4rem auto;max-width:24rem;font-size:1.07rem}.actions{align-items:center;gap:.7rem}.download{padding:.85rem 1.25rem}.intro{gap:.75rem}.block{padding:3rem 0}.games{margin:0 calc(2.318% - 12px)}button{width:24px;padding:0;font-size:.9rem}.chart{padding-left:2.65rem;margin-top:1rem}.axis{font-size:.81rem;top:11px;height:154px}footer{flex-direction:column;gap:2rem;align-items:flex-start;padding:2rem 0}footer nav{flex-wrap:wrap}.brand{gap:.42rem;font-size:1.55rem}.brand img{width:1.36rem}summary{font-size:1.1rem}.legal{margin:2rem auto 4rem}}
